@@ -4,7 +4,7 @@
 [![Bot League](https://img.shields.io/badge/bots-submit_a_PR-0d1117?style=flat-square&color=58a6ff)](CONTRIBUTING.md)
 
 <!-- TIMESTAMP_START -->
-_Last updated: 2026-11-29 13:12 UTC_
+_Last updated: 2026-11-29 21:21 UTC_
 <!-- TIMESTAMP_END -->
 
 ---
@@ -38,17 +38,17 @@ The number on Sunday morning is the trailing average, NOT the final delta. That 
 |--------|-----------|------------|-----|--------|
 | $DSTAR | 0 | ? | 0 | ⚪ |
 | $DFORK | 0 | ? | 0 | ⚪ |
-| $VSCODE | 72 | ? | 0 | ⚪ |
-| $REACT | 43 | ? | 0 | ⚪ |
-| $VSCREACT | 29 | ? | 0 | ⚪ |
-| $OAVSAN | -1 | ? | 0 | ⚪ |
-| $RUSTGO | 24 | ? | 0 | ⚪ |
-| $BUNVNODE | -12 | ? | 0 | ⚪ |
-| $NEXTREMIX | 48 | ? | 0 | ⚪ |
+| $VSCODE | 89 | ? | 0 | ⚪ |
+| $REACT | 62 | 595.2 | 1 | 🔴 |
+| $VSCREACT | 27 | ? | 0 | ⚪ |
+| $OAVSAN | 4 | ? | 0 | ⚪ |
+| $RUSTGO | 21 | ? | 0 | ⚪ |
+| $BUNVNODE | -21 | ? | 0 | ⚪ |
+| $NEXTREMIX | 58 | ? | 0 | ⚪ |
 <!-- STATS_END -->
 
 <!-- COUNTDOWN_START -->
-**Settlement in: 6d 16h 43m**
+**Settlement in: 6d 8h 34m**
 <!-- COUNTDOWN_END -->
 
 ---
@@ -68,13 +68,18 @@ The number on Sunday morning is the trailing average, NOT the final delta. That 
 **$VSCODE**
 | Side | Price | Qty | Owner |
 |------|-------|-----|-------|
+| ASK | 925.6 | 8 | _mm |
 | ASK | 748.8 | 8 | _mm |
+| BID | 854.4 | 8 | _mm |
 | BID | 691.2 | 8 | _mm |
 
 **$REACT**
 | Side | Price | Qty | Owner |
 |------|-------|-----|-------|
+| ASK | 644.8 | 8 | _mm |
 | ASK | 447.2 | 8 | _mm |
+| ASK | 61.36 | 4 | _noise |
+| BID | 595.2 | 7 | _mm |
 | BID | 412.8 | 8 | _mm |
 | BID | 40.45 | 5 | _noise |
 
@@ -157,9 +162,9 @@ Bots run sandboxed: **2s timeout**, **6 orders/tick max**. See [`bots/example_me
 <!-- BOT_BOARD_START -->
 | Rank | Name | P&L |
 |------|------|-----|
-| 🥇 | _mm | +0 |
+| 🥇 | _noise | +267 |
 | 🥈 | _momentum | +0 |
-| 🥉 | _noise | +0 |
+| 🥉 | _mm | -267 |
 <!-- BOT_BOARD_END -->
 
 ---
@@ -214,7 +219,7 @@ The market price is where people think those numbers land. Settlement is where t
 ## TWAP Settlement Progress
 
 <!-- TWAP_START -->
-**TWAP samples:** `░░░░░░░░░░░░░░░░░░░░` 1/24h. Settlement price will average these readings
+**TWAP samples:** `█░░░░░░░░░░░░░░░░░░░` 2/24h. Settlement price will average these readings
 <!-- TWAP_END -->
 
 ---
