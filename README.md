@@ -4,7 +4,7 @@
 [![Bot League](https://img.shields.io/badge/bots-submit_a_PR-0d1117?style=flat-square&color=58a6ff)](CONTRIBUTING.md)
 
 <!-- TIMESTAMP_START -->
-_Last updated: 2026-12-01 22:43 UTC_
+_Last updated: 2026-12-02 17:53 UTC_
 <!-- TIMESTAMP_END -->
 
 ---
@@ -38,17 +38,17 @@ The number on Sunday morning is the trailing average, NOT the final delta. That 
 |--------|-----------|------------|-----|--------|
 | $DSTAR | 0 | ? | 0 | ⚪ |
 | $DFORK | 0 | ? | 0 | ⚪ |
-| $VSCODE | 211 | ? | 0 | ⚪ |
-| $REACT | 138 | 61.36 | 5 | 🟢 |
-| $VSCREACT | 73 | ? | 0 | ⚪ |
-| $OAVSAN | 8 | ? | 0 | ⚪ |
-| $RUSTGO | 99 | ? | 0 | ⚪ |
-| $BUNVNODE | -46 | ? | 0 | ⚪ |
-| $NEXTREMIX | 121 | ? | 0 | ⚪ |
+| $VSCODE | 282 | ? | 0 | ⚪ |
+| $REACT | 165 | 144.56 | 6 | 🟢 |
+| $VSCREACT | 117 | ? | 0 | ⚪ |
+| $OAVSAN | 11 | ? | 0 | ⚪ |
+| $RUSTGO | 172 | ? | 0 | ⚪ |
+| $BUNVNODE | -56 | ? | 0 | ⚪ |
+| $NEXTREMIX | 139 | ? | 0 | ⚪ |
 <!-- STATS_END -->
 
 <!-- COUNTDOWN_START -->
-**Settlement in: 4d 7h 12m**
+**Settlement in: 3d 12h 2m**
 <!-- COUNTDOWN_END -->
 
 ---
@@ -68,8 +68,8 @@ The number on Sunday morning is the trailing average, NOT the final delta. That 
 **$VSCODE**
 | Side | Price | Qty | Owner |
 |------|-------|-----|-------|
-| ASK | 690.12 | 8 | _mm |
 | ASK | 609.0 | 8 | _mm |
+| ASK | 586.86 | 8 | _mm |
 | ASK | 568.96 | 8 | _mm |
 | BID | 854.4 | 8 | _mm |
 | BID | 815.11 | 8 | _mm |
@@ -78,9 +78,9 @@ The number on Sunday morning is the trailing average, NOT the final delta. That 
 **$REACT**
 | Side | Price | Qty | Owner |
 |------|-------|-----|-------|
-| ASK | 431.22 | 8 | _mm |
 | ASK | 372.12 | 8 | _mm |
-| ASK | 144.56 | 5 | _noise |
+| ASK | 343.38 | 8 | _mm |
+| ASK | 144.56 | 4 | _noise |
 | BID | 595.2 | 7 | _mm |
 | BID | 530.59 | 4 | _mm |
 | BID | 431.54 | 8 | _mm |
@@ -164,9 +164,9 @@ Bots run sandboxed: **2s timeout**, **6 orders/tick max**. See [`bots/example_me
 <!-- BOT_BOARD_START -->
 | Rank | Name | P&L |
 |------|------|-----|
-| 🥇 | _mm | +1009 |
+| 🥇 | _mm | +1234 |
 | 🥈 | _momentum | +0 |
-| 🥉 | _noise | -1009 |
+| 🥉 | _noise | -1234 |
 <!-- BOT_BOARD_END -->
 
 ---
