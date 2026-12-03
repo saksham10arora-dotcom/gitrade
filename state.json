@@ -4,13 +4,13 @@
   "fair_value": {
     "DSTAR": 0,
     "DFORK": 0,
-    "VSCODE": -42,
-    "REACT": -175,
-    "VSCREACT": 133,
-    "OAVSAN": 5,
-    "RUSTGO": 215,
-    "BUNVNODE": 308,
-    "NEXTREMIX": 160
+    "VSCODE": -39,
+    "REACT": -171,
+    "VSCREACT": 132,
+    "OAVSAN": 4,
+    "RUSTGO": 221,
+    "BUNVNODE": 310,
+    "NEXTREMIX": 161
   },
   "books": {
     "DSTAR": {
@@ -473,15 +473,15 @@
   "current_raw_snapshot": {
     "gitrade_stars": 0,
     "gitrade_forks": 0,
-    "vscode_stars": 195718,
-    "react_stars": 252707,
+    "vscode_stars": 195721,
+    "react_stars": 252711,
     "openai_sdk_stars": 32302,
-    "anthropic_sdk_stars": 4139,
-    "rust_stars": 122574,
+    "anthropic_sdk_stars": 4140,
+    "rust_stars": 122580,
     "go_stars": 139735,
-    "bun_stars": 97200,
-    "node_stars": 123832,
-    "nextjs_stars": 143943,
+    "bun_stars": 97203,
+    "node_stars": 123833,
+    "nextjs_stars": 143944,
     "remix_stars": 56660
   },
   "weekly_volume": {
@@ -491,6 +491,6 @@
     "_mm",
     "_noise"
   ],
-  "tick": 467,
+  "tick": 468,
   "star_cache": {}
 }
