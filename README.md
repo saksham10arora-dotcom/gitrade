@@ -4,7 +4,7 @@
 [![Bot League](https://img.shields.io/badge/bots-submit_a_PR-0d1117?style=flat-square&color=58a6ff)](CONTRIBUTING.md)
 
 <!-- TIMESTAMP_START -->
-_Last updated: 2026-12-03 19:26 UTC_
+_Last updated: 2026-12-04 09:58 UTC_
 <!-- TIMESTAMP_END -->
 
 ---
@@ -38,17 +38,17 @@ The number on Sunday morning is the trailing average, NOT the final delta. That 
 |--------|-----------|------------|-----|--------|
 | $DSTAR | 0 | ? | 0 | ⚪ |
 | $DFORK | 0 | ? | 0 | ⚪ |
-| $VSCODE | -39 | ? | 0 | ⚪ |
-| $REACT | -171 | 144.56 | 6 | 🔴 |
-| $VSCREACT | 132 | ? | 0 | ⚪ |
-| $OAVSAN | 4 | ? | 0 | ⚪ |
-| $RUSTGO | 221 | ? | 0 | ⚪ |
-| $BUNVNODE | 310 | ? | 0 | ⚪ |
-| $NEXTREMIX | 161 | ? | 0 | ⚪ |
+| $VSCODE | -12 | ? | 0 | ⚪ |
+| $REACT | -157 | 144.56 | 6 | 🔴 |
+| $VSCREACT | 145 | ? | 0 | ⚪ |
+| $OAVSAN | 8 | ? | 0 | ⚪ |
+| $RUSTGO | 228 | ? | 0 | ⚪ |
+| $BUNVNODE | 305 | ? | 0 | ⚪ |
+| $NEXTREMIX | 186 | ? | 0 | ⚪ |
 <!-- STATS_END -->
 
 <!-- COUNTDOWN_START -->
-**Settlement in: 2d 10h 29m**
+**Settlement in: 1d 19h 56m**
 <!-- COUNTDOWN_END -->
 
 ---
@@ -221,7 +221,7 @@ The market price is where people think those numbers land. Settlement is where t
 ## TWAP Settlement Progress
 
 <!-- TWAP_START -->
-**TWAP samples:** `░░░░░░░░░░░░░░░░░░░░` 1/24h. Settlement price will average these readings
+**TWAP samples:** `█░░░░░░░░░░░░░░░░░░░` 2/24h. Settlement price will average these readings
 <!-- TWAP_END -->
 
 ---
