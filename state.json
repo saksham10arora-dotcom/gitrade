@@ -8,7 +8,7 @@
     "REACT": -483,
     "VSCREACT": 126,
     "OAVSAN": 5,
-    "RUSTGO": 246,
+    "RUSTGO": 245,
     "BUNVNODE": 622,
     "NEXTREMIX": 173
   },
@@ -505,7 +505,7 @@
     "react_stars": 252399,
     "openai_sdk_stars": 32309,
     "anthropic_sdk_stars": 4146,
-    "rust_stars": 122333,
+    "rust_stars": 122332,
     "go_stars": 139463,
     "bun_stars": 97236,
     "node_stars": 123554,
@@ -519,6 +519,6 @@
     "_mm",
     "_noise"
   ],
-  "tick": 470,
+  "tick": 471,
   "star_cache": {}
 }
