@@ -4,12 +4,12 @@
   "fair_value": {
     "DSTAR": 0,
     "DFORK": 0,
-    "VSCODE": 201,
-    "REACT": 46,
-    "VSCREACT": 155,
+    "VSCODE": 241,
+    "REACT": 48,
+    "VSCREACT": 193,
     "OAVSAN": -2,
-    "RUSTGO": 59,
-    "BUNVNODE": 5,
+    "RUSTGO": 63,
+    "BUNVNODE": 7,
     "NEXTREMIX": 10
   },
   "books": {
@@ -349,6 +349,20 @@
         "BUNVNODE": -1,
         "NEXTREMIX": 12
       }
+    },
+    {
+      "ts": 1796605118.4937615,
+      "stats": {
+        "DSTAR": 0,
+        "DFORK": 0,
+        "VSCODE": 241,
+        "REACT": 48,
+        "VSCREACT": 193,
+        "OAVSAN": -2,
+        "RUSTGO": 63,
+        "BUNVNODE": 7,
+        "NEXTREMIX": 10
+      }
     }
   ],
   "prior_week_snapshot": {
@@ -368,16 +382,16 @@
   "current_raw_snapshot": {
     "gitrade_stars": 0,
     "gitrade_forks": 0,
-    "vscode_stars": 195689,
-    "react_stars": 252476,
+    "vscode_stars": 195729,
+    "react_stars": 252478,
     "openai_sdk_stars": 32316,
     "anthropic_sdk_stars": 4149,
-    "rust_stars": 122478,
-    "go_stars": 139521,
-    "bun_stars": 97294,
-    "node_stars": 123620,
-    "nextjs_stars": 143974,
-    "remix_stars": 56664
+    "rust_stars": 122483,
+    "go_stars": 139522,
+    "bun_stars": 97297,
+    "node_stars": 123621,
+    "nextjs_stars": 143975,
+    "remix_stars": 56665
   },
   "weekly_volume": {
     "REACT": 8
