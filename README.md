@@ -4,7 +4,7 @@
 [![Bot League](https://img.shields.io/badge/bots-submit_a_PR-0d1117?style=flat-square&color=58a6ff)](CONTRIBUTING.md)
 
 <!-- TIMESTAMP_START -->
-_Last updated: 2026-12-07 16:24 UTC_
+_Last updated: 2026-12-08 05:21 UTC_
 <!-- TIMESTAMP_END -->
 
 ---
@@ -38,17 +38,17 @@ The number on Sunday morning is the trailing average, NOT the final delta. That 
 |--------|-----------|------------|-----|--------|
 | $DSTAR | 0 | ? | 0 | ⚪ |
 | $DFORK | 0 | ? | 0 | ⚪ |
-| $VSCODE | 267 | ? | 0 | ⚪ |
-| $REACT | 67 | 31.88 | 8 | 🟢 |
-| $VSCREACT | 200 | ? | 0 | ⚪ |
-| $OAVSAN | -3 | ? | 0 | ⚪ |
-| $RUSTGO | 83 | ? | 0 | ⚪ |
-| $BUNVNODE | 41 | ? | 0 | ⚪ |
-| $NEXTREMIX | 55 | ? | 0 | ⚪ |
+| $VSCODE | 290 | ? | 0 | ⚪ |
+| $REACT | 82 | 31.88 | 8 | 🟢 |
+| $VSCREACT | 208 | ? | 0 | ⚪ |
+| $OAVSAN | 2 | ? | 0 | ⚪ |
+| $RUSTGO | 87 | ? | 0 | ⚪ |
+| $BUNVNODE | 37 | ? | 0 | ⚪ |
+| $NEXTREMIX | 70 | ? | 0 | ⚪ |
 <!-- STATS_END -->
 
 <!-- COUNTDOWN_START -->
-**Settlement in: 5d 13h 41m**
+**Settlement in: 5d 0h 44m**
 <!-- COUNTDOWN_END -->
 
 ---
@@ -68,7 +68,7 @@ The number on Sunday morning is the trailing average, NOT the final delta. That 
 **$VSCODE**
 | Side | Price | Qty | Owner |
 |------|-------|-----|-------|
-| ASK | 1360.02 | 8 | _mm |
+| ASK | 1072.13 | 8 | _mm |
 | ASK | 364.0 | 8 | _mm |
 | ASK | 124.8 | 8 | _mm |
 | BID | 1885.39 | 8 | _mm |
@@ -78,8 +78,8 @@ The number on Sunday morning is the trailing average, NOT the final delta. That 
 **$REACT**
 | Side | Price | Qty | Owner |
 |------|-------|-----|-------|
-| ASK | 343.2 | 8 | _mm |
 | ASK | 341.28 | 8 | _mm |
+| ASK | 303.15 | 8 | _mm |
 | ASK | 218.4 | 8 | _mm |
 | BID | 557.05 | 8 | _mm |
 | BID | 424.27 | 5 | _mm |
@@ -221,7 +221,7 @@ The market price is where people think those numbers land. Settlement is where t
 ## TWAP Settlement Progress
 
 <!-- TWAP_START -->
-**TWAP samples:** `███░░░░░░░░░░░░░░░░░` 4/24h. Settlement price will average these readings
+**TWAP samples:** `██░░░░░░░░░░░░░░░░░░` 3/24h. Settlement price will average these readings
 <!-- TWAP_END -->
 
 ---
