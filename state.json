@@ -4,13 +4,13 @@
   "fair_value": {
     "DSTAR": 0,
     "DFORK": 0,
-    "VSCODE": 158,
-    "REACT": 117,
-    "VSCREACT": 41,
+    "VSCODE": 77,
+    "REACT": 60,
+    "VSCREACT": 17,
     "OAVSAN": 16,
-    "RUSTGO": 145,
-    "BUNVNODE": -67,
-    "NEXTREMIX": 98
+    "RUSTGO": 143,
+    "BUNVNODE": 19,
+    "NEXTREMIX": 94
   },
   "books": {
     "DSTAR": {
@@ -503,34 +503,6 @@
   "trader_cache": {},
   "twap_samples": [
     {
-      "ts": 1796723573.7308218,
-      "stats": {
-        "DSTAR": 0,
-        "DFORK": 0,
-        "VSCODE": 297,
-        "REACT": 87,
-        "VSCREACT": 210,
-        "OAVSAN": 4,
-        "RUSTGO": 99,
-        "BUNVNODE": 34,
-        "NEXTREMIX": 74
-      }
-    },
-    {
-      "ts": 1796766318.2998636,
-      "stats": {
-        "DSTAR": 0,
-        "DFORK": 0,
-        "VSCODE": 316,
-        "REACT": 101,
-        "VSCREACT": 215,
-        "OAVSAN": 8,
-        "RUSTGO": 106,
-        "BUNVNODE": -14,
-        "NEXTREMIX": 80
-      }
-    },
-    {
       "ts": 1796797622.5324137,
       "stats": {
         "DSTAR": 0,
@@ -542,6 +514,20 @@
         "RUSTGO": 126,
         "BUNVNODE": -50,
         "NEXTREMIX": 97
+      }
+    },
+    {
+      "ts": 1796853836.9640837,
+      "stats": {
+        "DSTAR": 0,
+        "DFORK": 0,
+        "VSCODE": 77,
+        "REACT": 60,
+        "VSCREACT": 17,
+        "OAVSAN": 16,
+        "RUSTGO": 143,
+        "BUNVNODE": 19,
+        "NEXTREMIX": 94
       }
     }
   ],
@@ -562,15 +548,15 @@
   "current_raw_snapshot": {
     "gitrade_stars": 0,
     "gitrade_forks": 0,
-    "vscode_stars": 195646,
-    "react_stars": 252547,
-    "openai_sdk_stars": 32335,
-    "anthropic_sdk_stars": 4150,
-    "rust_stars": 122620,
-    "go_stars": 139577,
-    "bun_stars": 97402,
-    "node_stars": 123800,
-    "nextjs_stars": 144065,
+    "vscode_stars": 195565,
+    "react_stars": 252490,
+    "openai_sdk_stars": 32336,
+    "anthropic_sdk_stars": 4151,
+    "rust_stars": 122540,
+    "go_stars": 139499,
+    "bun_stars": 97406,
+    "node_stars": 123718,
+    "nextjs_stars": 144061,
     "remix_stars": 56667
   },
   "weekly_volume": {
