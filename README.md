@@ -4,7 +4,7 @@
 [![Bot League](https://img.shields.io/badge/bots-submit_a_PR-0d1117?style=flat-square&color=58a6ff)](CONTRIBUTING.md)
 
 <!-- TIMESTAMP_START -->
-_Last updated: 2026-12-08 17:03 UTC_
+_Last updated: 2026-12-09 02:40 UTC_
 <!-- TIMESTAMP_END -->
 
 ---
@@ -38,17 +38,17 @@ The number on Sunday morning is the trailing average, NOT the final delta. That 
 |--------|-----------|------------|-----|--------|
 | $DSTAR | 0 | ? | 0 | ⚪ |
 | $DFORK | 0 | ? | 0 | ⚪ |
-| $VSCODE | 312 | ? | 0 | ⚪ |
-| $REACT | 100 | 31.88 | 8 | 🟢 |
-| $VSCREACT | 212 | ? | 0 | ⚪ |
-| $OAVSAN | 7 | ? | 0 | ⚪ |
-| $RUSTGO | 101 | ? | 0 | ⚪ |
-| $BUNVNODE | 7 | ? | 0 | ⚪ |
-| $NEXTREMIX | 73 | ? | 0 | ⚪ |
+| $VSCODE | 319 | ? | 0 | ⚪ |
+| $REACT | 109 | 31.88 | 8 | 🟢 |
+| $VSCREACT | 210 | ? | 0 | ⚪ |
+| $OAVSAN | 15 | ? | 0 | ⚪ |
+| $RUSTGO | 121 | ? | 0 | ⚪ |
+| $BUNVNODE | -36 | ? | 0 | ⚪ |
+| $NEXTREMIX | 89 | ? | 0 | ⚪ |
 <!-- STATS_END -->
 
 <!-- COUNTDOWN_START -->
-**Settlement in: 4d 13h 2m**
+**Settlement in: 4d 3h 25m**
 <!-- COUNTDOWN_END -->
 
 ---
@@ -68,7 +68,7 @@ The number on Sunday morning is the trailing average, NOT the final delta. That 
 **$VSCODE**
 | Side | Price | Qty | Owner |
 |------|-------|-----|-------|
-| ASK | 924.56 | 8 | _mm |
+| ASK | 812.74 | 8 | _mm |
 | ASK | 364.0 | 8 | _mm |
 | ASK | 124.8 | 8 | _mm |
 | BID | 1885.39 | 8 | _mm |
@@ -78,9 +78,9 @@ The number on Sunday morning is the trailing average, NOT the final delta. That 
 **$REACT**
 | Side | Price | Qty | Owner |
 |------|-------|-----|-------|
-| ASK | 303.15 | 8 | _mm |
-| ASK | 296.33 | 8 | _mm |
+| ASK | 277.71 | 8 | _mm |
 | ASK | 218.4 | 8 | _mm |
+| ASK | 106.6 | 4 | _noise |
 | BID | 557.05 | 8 | _mm |
 | BID | 424.27 | 5 | _mm |
 | BID | 316.8 | 7 | _mm |
@@ -164,9 +164,9 @@ Bots run sandboxed: **2s timeout**, **6 orders/tick max**. See [`bots/example_me
 <!-- BOT_BOARD_START -->
 | Rank | Name | P&L |
 |------|------|-----|
-| 🥇 | _mm | +2178 |
+| 🥇 | _mm | +1730 |
 | 🥈 | _momentum | +0 |
-| 🥉 | _noise | -2178 |
+| 🥉 | _noise | -1730 |
 <!-- BOT_BOARD_END -->
 
 ---
@@ -221,7 +221,7 @@ The market price is where people think those numbers land. Settlement is where t
 ## TWAP Settlement Progress
 
 <!-- TWAP_START -->
-**TWAP samples:** `█░░░░░░░░░░░░░░░░░░░` 2/24h. Settlement price will average these readings
+**TWAP samples:** `██░░░░░░░░░░░░░░░░░░` 3/24h. Settlement price will average these readings
 <!-- TWAP_END -->
 
 ---
