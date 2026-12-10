@@ -4,7 +4,7 @@
 [![Bot League](https://img.shields.io/badge/bots-submit_a_PR-0d1117?style=flat-square&color=58a6ff)](CONTRIBUTING.md)
 
 <!-- TIMESTAMP_START -->
-_Last updated: 2026-12-10 05:58 UTC_
+_Last updated: 2026-12-10 22:25 UTC_
 <!-- TIMESTAMP_END -->
 
 ---
@@ -38,17 +38,17 @@ The number on Sunday morning is the trailing average, NOT the final delta. That 
 |--------|-----------|------------|-----|--------|
 | $DSTAR | 0 | ? | 0 | ⚪ |
 | $DFORK | 0 | ? | 0 | ⚪ |
-| $VSCODE | 83 | ? | 0 | ⚪ |
-| $REACT | 68 | 31.88 | 8 | 🟢 |
-| $VSCREACT | 15 | ? | 0 | ⚪ |
-| $OAVSAN | 13 | ? | 0 | ⚪ |
-| $RUSTGO | 143 | ? | 0 | ⚪ |
-| $BUNVNODE | 23 | ? | 0 | ⚪ |
-| $NEXTREMIX | 89 | ? | 0 | ⚪ |
+| $VSCODE | 97 | ? | 0 | ⚪ |
+| $REACT | 77 | 31.88 | 8 | 🟢 |
+| $VSCREACT | 20 | ? | 0 | ⚪ |
+| $OAVSAN | 17 | ? | 0 | ⚪ |
+| $RUSTGO | 165 | ? | 0 | ⚪ |
+| $BUNVNODE | 33 | ? | 0 | ⚪ |
+| $NEXTREMIX | 90 | ? | 0 | ⚪ |
 <!-- STATS_END -->
 
 <!-- COUNTDOWN_START -->
-**Settlement in: 3d 0h 7m**
+**Settlement in: 2d 7h 40m**
 <!-- COUNTDOWN_END -->
 
 ---
@@ -68,8 +68,8 @@ The number on Sunday morning is the trailing average, NOT the final delta. That 
 **$VSCODE**
 | Side | Price | Qty | Owner |
 |------|-------|-----|-------|
-| ASK | 338.88 | 8 | _mm |
 | ASK | 151.26 | 8 | _mm |
+| ASK | 150.89 | 8 | _mm |
 | ASK | 124.8 | 8 | _mm |
 | BID | 1885.39 | 8 | _mm |
 | BID | 1853.87 | 8 | _mm |
@@ -78,9 +78,9 @@ The number on Sunday morning is the trailing average, NOT the final delta. That 
 **$REACT**
 | Side | Price | Qty | Owner |
 |------|-------|-----|-------|
-| ASK | 123.93 | 8 | _mm |
 | ASK | 115.69 | 5 | _noise |
 | ASK | 106.6 | 4 | _noise |
+| ASK | 76.58 | 5 | _noise |
 | BID | 557.05 | 8 | _mm |
 | BID | 424.27 | 5 | _mm |
 | BID | 316.8 | 7 | _mm |
@@ -164,9 +164,9 @@ Bots run sandboxed: **2s timeout**, **6 orders/tick max**. See [`bots/example_me
 <!-- BOT_BOARD_START -->
 | Rank | Name | P&L |
 |------|------|-----|
-| 🥇 | _mm | +1730 |
+| 🥇 | _mm | +1610 |
 | 🥈 | _momentum | +0 |
-| 🥉 | _noise | -1730 |
+| 🥉 | _noise | -1610 |
 <!-- BOT_BOARD_END -->
 
 ---
