@@ -4,7 +4,7 @@
 [![Bot League](https://img.shields.io/badge/bots-submit_a_PR-0d1117?style=flat-square&color=58a6ff)](CONTRIBUTING.md)
 
 <!-- TIMESTAMP_START -->
-_Last updated: 2026-12-15 11:37 UTC_
+_Last updated: 2026-12-16 05:15 UTC_
 <!-- TIMESTAMP_END -->
 
 ---
@@ -38,17 +38,17 @@ The number on Sunday morning is the trailing average, NOT the final delta. That 
 |--------|-----------|------------|-----|--------|
 | $DSTAR | 0 | ? | 0 | ⚪ |
 | $DFORK | 0 | ? | 0 | ⚪ |
-| $VSCODE | -1193 | ? | 0 | ⚪ |
-| $REACT | -1171 | 91.5 | 9 | 🔴 |
-| $VSCREACT | -22 | ? | 0 | ⚪ |
-| $OAVSAN | 10 | ? | 0 | ⚪ |
-| $RUSTGO | 115 | ? | 0 | ⚪ |
-| $BUNVNODE | 1134 | ? | 0 | ⚪ |
-| $NEXTREMIX | 11 | ? | 0 | ⚪ |
+| $VSCODE | -1154 | ? | 0 | ⚪ |
+| $REACT | -1150 | 91.5 | 9 | 🔴 |
+| $VSCREACT | -4 | ? | 0 | ⚪ |
+| $OAVSAN | 16 | ? | 0 | ⚪ |
+| $RUSTGO | 143 | ? | 0 | ⚪ |
+| $BUNVNODE | 1116 | ? | 0 | ⚪ |
+| $NEXTREMIX | 27 | ? | 0 | ⚪ |
 <!-- STATS_END -->
 
 <!-- COUNTDOWN_START -->
-**Settlement in: 5d 0h 19m**
+**Settlement in: 4d 6h 41m**
 <!-- COUNTDOWN_END -->
 
 ---
