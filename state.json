@@ -4,9 +4,9 @@
   "fair_value": {
     "DSTAR": 0,
     "DFORK": 0,
-    "VSCODE": -1094,
+    "VSCODE": -1092,
     "REACT": -1105,
-    "VSCREACT": 11,
+    "VSCREACT": 13,
     "OAVSAN": 23,
     "RUSTGO": 191,
     "BUNVNODE": 1092,
@@ -299,20 +299,6 @@
   "trader_cache": {},
   "twap_samples": [
     {
-      "ts": 1797433495.6308818,
-      "stats": {
-        "DSTAR": 0,
-        "DFORK": 0,
-        "VSCODE": -1141,
-        "REACT": -1138,
-        "VSCREACT": -3,
-        "OAVSAN": 18,
-        "RUSTGO": 160,
-        "BUNVNODE": 1114,
-        "NEXTREMIX": 34
-      }
-    },
-    {
       "ts": 1797461637.8396049,
       "stats": {
         "DSTAR": 0,
@@ -353,6 +339,20 @@
         "BUNVNODE": 1102,
         "NEXTREMIX": 54
       }
+    },
+    {
+      "ts": 1797527013.6752553,
+      "stats": {
+        "DSTAR": 0,
+        "DFORK": 0,
+        "VSCODE": -1092,
+        "REACT": -1105,
+        "VSCREACT": 13,
+        "OAVSAN": 23,
+        "RUSTGO": 191,
+        "BUNVNODE": 1092,
+        "NEXTREMIX": 55
+      }
     }
   ],
   "prior_week_snapshot": {
@@ -372,7 +372,7 @@
   "current_raw_snapshot": {
     "gitrade_stars": 0,
     "gitrade_forks": 0,
-    "vscode_stars": 194456,
+    "vscode_stars": 194458,
     "react_stars": 251461,
     "openai_sdk_stars": 32395,
     "anthropic_sdk_stars": 4179,
