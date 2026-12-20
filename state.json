@@ -4,9 +4,9 @@
   "fair_value": {
     "DSTAR": 0,
     "DFORK": 0,
-    "VSCODE": -967,
+    "VSCODE": -966,
     "REACT": -1027,
-    "VSCREACT": 60,
+    "VSCREACT": 61,
     "OAVSAN": 40,
     "RUSTGO": 310,
     "BUNVNODE": 1112,
@@ -400,14 +400,14 @@
   "current_raw_snapshot": {
     "gitrade_stars": 0,
     "gitrade_forks": 0,
-    "vscode_stars": 194583,
+    "vscode_stars": 194584,
     "react_stars": 251539,
     "openai_sdk_stars": 32420,
     "anthropic_sdk_stars": 4187,
     "rust_stars": 121807,
     "go_stars": 138382,
-    "bun_stars": 97430,
-    "node_stars": 122625,
+    "bun_stars": 97431,
+    "node_stars": 122626,
     "nextjs_stars": 144072,
     "remix_stars": 56675
   },
@@ -418,6 +418,6 @@
     "_mm",
     "_noise"
   ],
-  "tick": 510,
+  "tick": 511,
   "star_cache": {}
 }
