@@ -1,116 +1,27 @@
 {
-  "week_number": 16,
-  "week_start_ts": 1797163011.314251,
+  "week_number": 17,
+  "week_start_ts": 1797738780.1380491,
   "fair_value": {
-    "DSTAR": 0,
-    "DFORK": 0,
-    "VSCODE": -966,
-    "REACT": -1027,
-    "VSCREACT": 61,
-    "OAVSAN": 40,
-    "RUSTGO": 310,
-    "BUNVNODE": 1112,
-    "NEXTREMIX": 54
+    "DSTAR": 0.0,
+    "DFORK": 0.0,
+    "VSCODE": -986.3333,
+    "REACT": -1045.6667,
+    "VSCREACT": 59.3333,
+    "OAVSAN": 33.8333,
+    "RUSTGO": 291.1667,
+    "BUNVNODE": 1101.1667,
+    "NEXTREMIX": 47.5
   },
-  "books": {
-    "DSTAR": {
-      "bids": [],
-      "asks": []
-    },
-    "DFORK": {
-      "bids": [],
-      "asks": []
-    },
-    "VSCODE": {
-      "bids": [
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 158.6,
-          "ts": 1797258190.3241656
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 153.6,
-          "ts": 1797207082.072666
-        }
-      ],
-      "asks": [
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 166.4,
-          "ts": 1797207082.072666
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 171.82,
-          "ts": 1797258190.3241656
-        }
-      ]
-    },
-    "REACT": {
-      "bids": [
-        {
-          "owner": "_mm",
-          "qty": 4,
-          "price": 91.5,
-          "ts": 1797258190.3241656
-        },
-        {
-          "owner": "_mm",
-          "qty": 3,
-          "price": 38.4,
-          "ts": 1797207082.072666
-        }
-      ],
-      "asks": [
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 41.6,
-          "ts": 1797207082.072666
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 99.13,
-          "ts": 1797258190.3241656
-        }
-      ]
-    },
-    "VSCREACT": {
-      "bids": [],
-      "asks": []
-    },
-    "OAVSAN": {
-      "bids": [],
-      "asks": []
-    },
-    "RUSTGO": {
-      "bids": [],
-      "asks": []
-    },
-    "BUNVNODE": {
-      "bids": [],
-      "asks": []
-    },
-    "NEXTREMIX": {
-      "bids": [],
-      "asks": []
-    }
-  },
+  "books": {},
   "accounts": {
     "_mm": {
-      "cash": 519.5999999999999,
-      "cash_at_week_start": 1077.6,
+      "cash": 1000.0,
+      "cash_at_week_start": 1000.0,
       "positions": {
         "DSTAR": 0,
         "DFORK": 0,
         "VSCODE": 0,
-        "REACT": 9,
+        "REACT": 0,
         "VSCREACT": 0,
         "OAVSAN": 0,
         "RUSTGO": 0,
@@ -136,13 +47,13 @@
       "league": "human"
     },
     "_noise": {
-      "cash": 60159.89,
-      "cash_at_week_start": 59601.89,
+      "cash": 69570.89,
+      "cash_at_week_start": 69570.89,
       "positions": {
         "DSTAR": 0,
         "DFORK": 0,
         "VSCODE": 0,
-        "REACT": -9,
+        "REACT": 0,
         "VSCREACT": 0,
         "OAVSAN": 0,
         "RUSTGO": 0,
@@ -168,15 +79,8 @@
       "league": "human"
     }
   },
-  "last_price": {
-    "REACT": 91.5
-  },
-  "price_history": {
-    "REACT": [
-      38.4,
-      91.5
-    ]
-  },
+  "last_price": {},
+  "price_history": {},
   "hall_of_fame": [
     {
       "week": 1,
@@ -289,115 +193,23 @@
       "name": "_mm",
       "pnl": 77.6,
       "elo": 960.3
+    },
+    {
+      "week": 16,
+      "league": "bot",
+      "name": "_noise",
+      "pnl": 9969.0,
+      "elo": 1052.1
     }
   ],
   "elo": {
     "example_meanrev": 1000,
-    "_noise": 1039.7,
-    "_mm": 960.3
+    "_noise": 1052.1,
+    "_mm": 947.9
   },
   "trader_cache": {},
-  "twap_samples": [
-    {
-      "ts": 1797652491.9416533,
-      "stats": {
-        "DSTAR": 0,
-        "DFORK": 0,
-        "VSCODE": -1015,
-        "REACT": -1067,
-        "VSCREACT": 52,
-        "OAVSAN": 28,
-        "RUSTGO": 268,
-        "BUNVNODE": 1089,
-        "NEXTREMIX": 38
-      }
-    },
-    {
-      "ts": 1797673931.6718585,
-      "stats": {
-        "DSTAR": 0,
-        "DFORK": 0,
-        "VSCODE": -1003,
-        "REACT": -1061,
-        "VSCREACT": 58,
-        "OAVSAN": 31,
-        "RUSTGO": 279,
-        "BUNVNODE": 1091,
-        "NEXTREMIX": 46
-      }
-    },
-    {
-      "ts": 1797693702.0392973,
-      "stats": {
-        "DSTAR": 0,
-        "DFORK": 0,
-        "VSCODE": -986,
-        "REACT": -1048,
-        "VSCREACT": 62,
-        "OAVSAN": 32,
-        "RUSTGO": 287,
-        "BUNVNODE": 1097,
-        "NEXTREMIX": 47
-      }
-    },
-    {
-      "ts": 1797708619.503504,
-      "stats": {
-        "DSTAR": 0,
-        "DFORK": 0,
-        "VSCODE": -976,
-        "REACT": -1040,
-        "VSCREACT": 64,
-        "OAVSAN": 32,
-        "RUSTGO": 297,
-        "BUNVNODE": 1106,
-        "NEXTREMIX": 49
-      }
-    },
-    {
-      "ts": 1797720401.0703237,
-      "stats": {
-        "DSTAR": 0,
-        "DFORK": 0,
-        "VSCODE": -971,
-        "REACT": -1031,
-        "VSCREACT": 60,
-        "OAVSAN": 40,
-        "RUSTGO": 306,
-        "BUNVNODE": 1112,
-        "NEXTREMIX": 51
-      }
-    },
-    {
-      "ts": 1797730838.4826603,
-      "stats": {
-        "DSTAR": 0,
-        "DFORK": 0,
-        "VSCODE": -967,
-        "REACT": -1027,
-        "VSCREACT": 60,
-        "OAVSAN": 40,
-        "RUSTGO": 310,
-        "BUNVNODE": 1112,
-        "NEXTREMIX": 54
-      }
-    }
-  ],
+  "twap_samples": [],
   "prior_week_snapshot": {
-    "gitrade_stars": 0,
-    "gitrade_forks": 0,
-    "vscode_stars": 195550,
-    "react_stars": 252566,
-    "openai_sdk_stars": 32356,
-    "anthropic_sdk_stars": 4163,
-    "rust_stars": 122583,
-    "go_stars": 139468,
-    "bun_stars": 97348,
-    "node_stars": 123655,
-    "nextjs_stars": 144011,
-    "remix_stars": 56668
-  },
-  "current_raw_snapshot": {
     "gitrade_stars": 0,
     "gitrade_forks": 0,
     "vscode_stars": 194584,
@@ -411,13 +223,9 @@
     "nextjs_stars": 144072,
     "remix_stars": 56675
   },
-  "weekly_volume": {
-    "REACT": 9
-  },
-  "active_this_week": [
-    "_mm",
-    "_noise"
-  ],
+  "current_raw_snapshot": {},
+  "weekly_volume": {},
+  "active_this_week": [],
   "tick": 511,
   "star_cache": {}
 }
