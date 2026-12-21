@@ -4,7 +4,7 @@
 [![Bot League](https://img.shields.io/badge/bots-submit_a_PR-0d1117?style=flat-square&color=58a6ff)](CONTRIBUTING.md)
 
 <!-- TIMESTAMP_START -->
-_Last updated: 2026-12-20 22:33 UTC_
+_Last updated: 2026-12-21 01:35 UTC_
 <!-- TIMESTAMP_END -->
 
 ---
@@ -38,17 +38,17 @@ The number on Sunday morning is the trailing average, NOT the final delta. That 
 |--------|-----------|------------|-----|--------|
 | $DSTAR | 0 | ? | 0 | ⚪ |
 | $DFORK | 0 | ? | 0 | ⚪ |
-| $VSCODE | 28 | ? | 0 | ⚪ |
-| $REACT | -5 | ? | 0 | ⚪ |
+| $VSCODE | 29 | ? | 0 | ⚪ |
+| $REACT | -4 | ? | 0 | ⚪ |
 | $VSCREACT | 33 | ? | 0 | ⚪ |
-| $OAVSAN | -8 | ? | 0 | ⚪ |
-| $RUSTGO | 51 | ? | 0 | ⚪ |
-| $BUNVNODE | 21 | ? | 0 | ⚪ |
-| $NEXTREMIX | 18 | ? | 0 | ⚪ |
+| $OAVSAN | -9 | ? | 0 | ⚪ |
+| $RUSTGO | 56 | ? | 0 | ⚪ |
+| $BUNVNODE | 22 | ? | 0 | ⚪ |
+| $NEXTREMIX | 22 | ? | 0 | ⚪ |
 <!-- STATS_END -->
 
 <!-- COUNTDOWN_START -->
-**Settlement in: 6d 5h 19m**
+**Settlement in: 6d 2h 17m**
 <!-- COUNTDOWN_END -->
 
 ---
@@ -72,8 +72,8 @@ The number on Sunday morning is the trailing average, NOT the final delta. That 
 | ASK | 93.6 | 8 | _mm |
 | ASK | 10.4 | 8 | _mm |
 | BID | 241.85 | 8 | _mm |
+| BID | 215.48 | 8 | _mm |
 | BID | 201.6 | 8 | _mm |
-| BID | 86.4 | 8 | _mm |
 
 **$REACT**
 | Side | Price | Qty | Owner |
@@ -215,7 +215,7 @@ The market price is where people think those numbers land. Settlement is where t
 ## TWAP Settlement Progress
 
 <!-- TWAP_START -->
-**TWAP samples:** `██░░░░░░░░░░░░░░░░░░` 3/24h. Settlement price will average these readings
+**TWAP samples:** `███░░░░░░░░░░░░░░░░░` 4/24h. Settlement price will average these readings
 <!-- TWAP_END -->
 
 ---
