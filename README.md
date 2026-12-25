@@ -4,7 +4,7 @@
 [![Bot League](https://img.shields.io/badge/bots-submit_a_PR-0d1117?style=flat-square&color=58a6ff)](CONTRIBUTING.md)
 
 <!-- TIMESTAMP_START -->
-_Last updated: 2026-12-25 00:52 UTC_
+_Last updated: 2026-12-25 07:32 UTC_
 <!-- TIMESTAMP_END -->
 
 ---
@@ -38,17 +38,17 @@ The number on Sunday morning is the trailing average, NOT the final delta. That 
 |--------|-----------|------------|-----|--------|
 | $DSTAR | 0 | ? | 0 | ⚪ |
 | $DFORK | 0 | ? | 0 | ⚪ |
-| $VSCODE | 41 | ? | 0 | ⚪ |
-| $REACT | 11 | 10.91 | 21 | 🟢 |
-| $VSCREACT | 30 | ? | 0 | ⚪ |
-| $OAVSAN | -5 | ? | 0 | ⚪ |
-| $RUSTGO | 75 | ? | 0 | ⚪ |
-| $BUNVNODE | 112 | ? | 0 | ⚪ |
-| $NEXTREMIX | -51 | ? | 0 | ⚪ |
+| $VSCODE | 57 | ? | 0 | ⚪ |
+| $REACT | 29 | 11.82 | 23 | 🟢 |
+| $VSCREACT | 28 | ? | 0 | ⚪ |
+| $OAVSAN | -4 | ? | 0 | ⚪ |
+| $RUSTGO | 101 | ? | 0 | ⚪ |
+| $BUNVNODE | 105 | ? | 0 | ⚪ |
+| $NEXTREMIX | -46 | ? | 0 | ⚪ |
 <!-- STATS_END -->
 
 <!-- COUNTDOWN_START -->
-**Settlement in: 2d 3h 0m**
+**Settlement in: 1d 20h 20m**
 <!-- COUNTDOWN_END -->
 
 ---
@@ -78,7 +78,7 @@ The number on Sunday morning is the trailing average, NOT the final delta. That 
 **$REACT**
 | Side | Price | Qty | Owner |
 |------|-------|-----|-------|
-| ASK | 11.82 | 3 | _mm |
+| ASK | 11.82 | 1 | _mm |
 | ASK | 11.27 | 1 | _noise |
 | ASK | 5.92 | 2 | _noise |
 | BID | 141.76 | 7 | _mm |
@@ -164,9 +164,9 @@ Bots run sandboxed: **2s timeout**, **6 orders/tick max**. See [`bots/example_me
 <!-- BOT_BOARD_START -->
 | Rank | Name | P&L |
 |------|------|-----|
-| 🥇 | _noise | +774 |
+| 🥇 | _noise | +898 |
 | 🥈 | _momentum | +0 |
-| 🥉 | _mm | -774 |
+| 🥉 | _mm | -898 |
 <!-- BOT_BOARD_END -->
 
 ---
@@ -221,7 +221,7 @@ The market price is where people think those numbers land. Settlement is where t
 ## TWAP Settlement Progress
 
 <!-- TWAP_START -->
-**TWAP samples:** `███░░░░░░░░░░░░░░░░░` 4/24h. Settlement price will average these readings
+**TWAP samples:** `████░░░░░░░░░░░░░░░░` 5/24h. Settlement price will average these readings
 <!-- TWAP_END -->
 
 ---
