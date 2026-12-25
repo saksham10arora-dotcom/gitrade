@@ -4,7 +4,7 @@
 [![Bot League](https://img.shields.io/badge/bots-submit_a_PR-0d1117?style=flat-square&color=58a6ff)](CONTRIBUTING.md)
 
 <!-- TIMESTAMP_START -->
-_Last updated: 2026-12-24 20:41 UTC_
+_Last updated: 2026-12-25 00:52 UTC_
 <!-- TIMESTAMP_END -->
 
 ---
@@ -38,17 +38,17 @@ The number on Sunday morning is the trailing average, NOT the final delta. That 
 |--------|-----------|------------|-----|--------|
 | $DSTAR | 0 | ? | 0 | ⚪ |
 | $DFORK | 0 | ? | 0 | ⚪ |
-| $VSCODE | 29 | ? | 0 | ⚪ |
-| $REACT | -4 | 10.91 | 21 | 🔴 |
-| $VSCREACT | 33 | ? | 0 | ⚪ |
+| $VSCODE | 41 | ? | 0 | ⚪ |
+| $REACT | 11 | 10.91 | 21 | 🟢 |
+| $VSCREACT | 30 | ? | 0 | ⚪ |
 | $OAVSAN | -5 | ? | 0 | ⚪ |
 | $RUSTGO | 75 | ? | 0 | ⚪ |
-| $BUNVNODE | 127 | ? | 0 | ⚪ |
-| $NEXTREMIX | -52 | ? | 0 | ⚪ |
+| $BUNVNODE | 112 | ? | 0 | ⚪ |
+| $NEXTREMIX | -51 | ? | 0 | ⚪ |
 <!-- STATS_END -->
 
 <!-- COUNTDOWN_START -->
-**Settlement in: 2d 7h 11m**
+**Settlement in: 2d 3h 0m**
 <!-- COUNTDOWN_END -->
 
 ---
@@ -78,8 +78,8 @@ The number on Sunday morning is the trailing average, NOT the final delta. That 
 **$REACT**
 | Side | Price | Qty | Owner |
 |------|-------|-----|-------|
-| ASK | 23.03 | 4 | _mm |
 | ASK | 11.82 | 3 | _mm |
+| ASK | 11.27 | 1 | _noise |
 | ASK | 5.92 | 2 | _noise |
 | BID | 141.76 | 7 | _mm |
 | BID | 133.36 | 7 | _mm |
