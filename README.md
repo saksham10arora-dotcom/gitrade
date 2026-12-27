@@ -4,7 +4,7 @@
 [![Bot League](https://img.shields.io/badge/bots-submit_a_PR-0d1117?style=flat-square&color=58a6ff)](CONTRIBUTING.md)
 
 <!-- TIMESTAMP_START -->
-_Last updated: 2026-12-27 15:42 UTC_
+_Last updated: 2026-12-27 20:09 UTC_
 <!-- TIMESTAMP_END -->
 
 ---
@@ -38,17 +38,17 @@ The number on Sunday morning is the trailing average, NOT the final delta. That 
 |--------|-----------|------------|-----|--------|
 | $DSTAR | 0 | ? | 0 | ⚪ |
 | $DFORK | 0 | ? | 0 | ⚪ |
-| $VSCODE | 23 | ? | 0 | ⚪ |
-| $REACT | 14 | ? | 0 | ⚪ |
-| $VSCREACT | 9 | ? | 0 | ⚪ |
-| $OAVSAN | 3 | ? | 0 | ⚪ |
-| $RUSTGO | 26 | ? | 0 | ⚪ |
-| $BUNVNODE | -27 | ? | 0 | ⚪ |
-| $NEXTREMIX | 21 | ? | 0 | ⚪ |
+| $VSCODE | 30 | ? | 0 | ⚪ |
+| $REACT | 18 | ? | 0 | ⚪ |
+| $VSCREACT | 12 | ? | 0 | ⚪ |
+| $OAVSAN | 4 | ? | 0 | ⚪ |
+| $RUSTGO | 36 | ? | 0 | ⚪ |
+| $BUNVNODE | -31 | ? | 0 | ⚪ |
+| $NEXTREMIX | 29 | ? | 0 | ⚪ |
 <!-- STATS_END -->
 
 <!-- COUNTDOWN_START -->
-**Settlement in: 6d 12h 55m**
+**Settlement in: 6d 8h 29m**
 <!-- COUNTDOWN_END -->
 
 ---
@@ -68,19 +68,22 @@ The number on Sunday morning is the trailing average, NOT the final delta. That 
 **$VSCODE**
 | Side | Price | Qty | Owner |
 |------|-------|-----|-------|
+| ASK | 312.0 | 8 | _mm |
 | ASK | 239.2 | 8 | _mm |
 | ASK | 72.8 | 8 | _mm |
+| BID | 288.0 | 8 | _mm |
 | BID | 220.8 | 8 | _mm |
 | BID | 67.2 | 8 | _mm |
 
 **$REACT**
 | Side | Price | Qty | Owner |
 |------|-------|-----|-------|
+| ASK | 187.2 | 8 | _mm |
 | ASK | 145.6 | 8 | _mm |
 | ASK | 83.2 | 8 | _mm |
+| BID | 172.8 | 8 | _mm |
 | BID | 134.4 | 8 | _mm |
 | BID | 76.8 | 8 | _mm |
-| BID | 13.33 | 5 | _noise |
 
 **$VSCREACT**
 | Side | Price | Qty | Owner |
@@ -218,7 +221,7 @@ The market price is where people think those numbers land. Settlement is where t
 ## TWAP Settlement Progress
 
 <!-- TWAP_START -->
-**TWAP samples:** `░░░░░░░░░░░░░░░░░░░░` 1/24h. Settlement price will average these readings
+**TWAP samples:** `█░░░░░░░░░░░░░░░░░░░` 2/24h. Settlement price will average these readings
 <!-- TWAP_END -->
 
 ---
