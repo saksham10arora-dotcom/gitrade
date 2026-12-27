@@ -1,614 +1,27 @@
 {
-  "week_number": 17,
-  "week_start_ts": 1797738780.1380491,
+  "week_number": 18,
+  "week_start_ts": 1798346292.5885324,
   "fair_value": {
-    "DSTAR": 0,
-    "DFORK": 0,
-    "VSCODE": 165,
-    "REACT": 117,
-    "VSCREACT": 48,
-    "OAVSAN": 1,
-    "RUSTGO": 159,
-    "BUNVNODE": 71,
-    "NEXTREMIX": 30
+    "DSTAR": 0.0,
+    "DFORK": 0.0,
+    "VSCODE": 134.4,
+    "REACT": 95.2,
+    "VSCREACT": 39.2,
+    "OAVSAN": -2.8,
+    "RUSTGO": 143.8,
+    "BUNVNODE": 87.4,
+    "NEXTREMIX": 6.2
   },
-  "books": {
-    "DSTAR": {
-      "bids": [],
-      "asks": []
-    },
-    "DFORK": {
-      "bids": [],
-      "asks": []
-    },
-    "VSCODE": {
-      "bids": [
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 241.85,
-          "ts": 1797806000.5282578
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 219.43,
-          "ts": 1798037771.788002
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 215.48,
-          "ts": 1797816921.1455674
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 212.9,
-          "ts": 1797986948.822402
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 208.83,
-          "ts": 1797972323.5167603
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 201.6,
-          "ts": 1797794015.9275117
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 183.08,
-          "ts": 1797951263.8640883
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 172.46,
-          "ts": 1797839779.4883504
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 160.32,
-          "ts": 1798336330.349631
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 157.33,
-          "ts": 1797875326.4567778
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 155.72,
-          "ts": 1798324153.7401068
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 150.26,
-          "ts": 1798310643.845636
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 140.39,
-          "ts": 1798292947.6372976
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 135.76,
-          "ts": 1797922680.9075336
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 116.4,
-          "ts": 1798267521.1420343
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 90.85,
-          "ts": 1798211684.0152094
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 87.25,
-          "ts": 1798231198.6815748
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 86.4,
-          "ts": 1797777947.1510365
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 85.93,
-          "ts": 1798245531.2002058
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 76.18,
-          "ts": 1797898826.3331032
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 74.34,
-          "ts": 1798183970.343126
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 56.52,
-          "ts": 1798159920.9242983
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 54.57,
-          "ts": 1798057978.5272317
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 41.46,
-          "ts": 1798144866.0257506
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 34.62,
-          "ts": 1798124473.600751
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 9.6,
-          "ts": 1797755093.158482
-        }
-      ],
-      "asks": [
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 10.4,
-          "ts": 1797755093.158482
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 37.51,
-          "ts": 1798124473.600751
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 44.92,
-          "ts": 1798144866.0257506
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 59.12,
-          "ts": 1798057978.5272317
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 61.24,
-          "ts": 1798159920.9242983
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 80.53,
-          "ts": 1798183970.343126
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 82.53,
-          "ts": 1797898826.3331032
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 93.09,
-          "ts": 1798245531.2002058
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 93.6,
-          "ts": 1797777947.1510365
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 94.52,
-          "ts": 1798231198.6815748
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 98.42,
-          "ts": 1798211684.0152094
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 126.1,
-          "ts": 1798267521.1420343
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 147.07,
-          "ts": 1797922680.9075336
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 152.09,
-          "ts": 1798292947.6372976
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 162.78,
-          "ts": 1798310643.845636
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 168.7,
-          "ts": 1798324153.7401068
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 170.44,
-          "ts": 1797875326.4567778
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 186.83,
-          "ts": 1797839779.4883504
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 198.33,
-          "ts": 1797951263.8640883
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 218.4,
-          "ts": 1797794015.9275117
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 226.23,
-          "ts": 1797972323.5167603
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 230.64,
-          "ts": 1797986948.822402
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 233.43,
-          "ts": 1797816921.1455674
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 237.72,
-          "ts": 1798037771.788002
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 262.0,
-          "ts": 1797806000.5282578
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 173.68,
-          "ts": 1798336330.349631
-        }
-      ]
-    },
-    "REACT": {
-      "bids": [
-        {
-          "owner": "_mm",
-          "qty": 7,
-          "price": 141.76,
-          "ts": 1798037771.788002
-        },
-        {
-          "owner": "_mm",
-          "qty": 7,
-          "price": 133.36,
-          "ts": 1797986948.822402
-        },
-        {
-          "owner": "_mm",
-          "qty": 6,
-          "price": 126.79,
-          "ts": 1797972323.5167603
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 113.68,
-          "ts": 1798336330.349631
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 111.09,
-          "ts": 1798324153.7401068
-        },
-        {
-          "owner": "_mm",
-          "qty": 7,
-          "price": 103.56,
-          "ts": 1798310643.845636
-        },
-        {
-          "owner": "_mm",
-          "qty": 2,
-          "price": 98.37,
-          "ts": 1797951263.8640883
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 97.44,
-          "ts": 1798292947.6372976
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 81.26,
-          "ts": 1798267521.1420343
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 65.31,
-          "ts": 1798245531.2002058
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 58.95,
-          "ts": 1798231198.6815748
-        },
-        {
-          "owner": "_mm",
-          "qty": 5,
-          "price": 54.02,
-          "ts": 1798211684.0152094
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 41.04,
-          "ts": 1797922680.9075336
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 37.82,
-          "ts": 1798183970.343126
-        },
-        {
-          "owner": "_mm",
-          "qty": 7,
-          "price": 21.26,
-          "ts": 1797875326.4567778
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 15.17,
-          "ts": 1798159920.9242983
-        },
-        {
-          "owner": "_mm",
-          "qty": 7,
-          "price": 10.91,
-          "ts": 1798057978.5272317
-        },
-        {
-          "owner": "_noise",
-          "qty": 5,
-          "price": 4.83,
-          "ts": 1797875326.4567778
-        }
-      ],
-      "asks": [
-        {
-          "owner": "_mm",
-          "qty": 5,
-          "price": 16.43,
-          "ts": 1798159920.9242983
-        },
-        {
-          "owner": "_mm",
-          "qty": 4,
-          "price": 23.03,
-          "ts": 1797875326.4567778
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 40.97,
-          "ts": 1798183970.343126
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 44.46,
-          "ts": 1797922680.9075336
-        },
-        {
-          "owner": "_noise",
-          "qty": 4,
-          "price": 52.59,
-          "ts": 1798231198.6815748
-        },
-        {
-          "owner": "_noise",
-          "qty": 3,
-          "price": 55.39,
-          "ts": 1798245531.2002058
-        },
-        {
-          "owner": "_noise",
-          "qty": 3,
-          "price": 57.95,
-          "ts": 1797986948.822402
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 58.52,
-          "ts": 1798211684.0152094
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 63.87,
-          "ts": 1798231198.6815748
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 70.75,
-          "ts": 1798245531.2002058
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 88.03,
-          "ts": 1798267521.1420343
-        },
-        {
-          "owner": "_noise",
-          "qty": 1,
-          "price": 102.92,
-          "ts": 1798310643.845636
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 105.56,
-          "ts": 1798292947.6372976
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 106.57,
-          "ts": 1797951263.8640883
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 112.19,
-          "ts": 1798310643.845636
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 120.35,
-          "ts": 1798324153.7401068
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 137.36,
-          "ts": 1797972323.5167603
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 144.47,
-          "ts": 1797986948.822402
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 153.57,
-          "ts": 1798037771.788002
-        },
-        {
-          "owner": "_mm",
-          "qty": 8,
-          "price": 123.16,
-          "ts": 1798336330.349631
-        },
-        {
-          "owner": "_noise",
-          "qty": 2,
-          "price": 123.4,
-          "ts": 1798336330.349631
-        }
-      ]
-    },
-    "VSCREACT": {
-      "bids": [],
-      "asks": []
-    },
-    "OAVSAN": {
-      "bids": [],
-      "asks": []
-    },
-    "RUSTGO": {
-      "bids": [],
-      "asks": []
-    },
-    "BUNVNODE": {
-      "bids": [],
-      "asks": []
-    },
-    "NEXTREMIX": {
-      "bids": [],
-      "asks": []
-    }
-  },
+  "books": {},
   "accounts": {
     "_mm": {
-      "cash": 22.18999999999994,
+      "cash": 1000.0,
       "cash_at_week_start": 1000.0,
       "positions": {
         "DSTAR": 0,
         "DFORK": 0,
         "VSCODE": 0,
-        "REACT": 1,
+        "REACT": 0,
         "VSCREACT": 0,
         "OAVSAN": 0,
         "RUSTGO": 0,
@@ -634,13 +47,13 @@
       "league": "human"
     },
     "_noise": {
-      "cash": 70548.7,
-      "cash_at_week_start": 69570.89,
+      "cash": 70453.5,
+      "cash_at_week_start": 70453.5,
       "positions": {
         "DSTAR": 0,
         "DFORK": 0,
         "VSCODE": 0,
-        "REACT": -1,
+        "REACT": 0,
         "VSCREACT": 0,
         "OAVSAN": 0,
         "RUSTGO": 0,
@@ -666,29 +79,8 @@
       "league": "human"
     }
   },
-  "last_price": {
-    "REACT": 16.43
-  },
-  "price_history": {
-    "REACT": [
-      98.37,
-      126.79,
-      133.36,
-      98.37,
-      23.03,
-      12.76,
-      141.76,
-      21.26,
-      10.91,
-      11.82,
-      5.92,
-      11.27,
-      11.82,
-      16.43,
-      44.28,
-      16.43
-    ]
-  },
+  "last_price": {},
+  "price_history": {},
   "hall_of_fame": [
     {
       "week": 1,
@@ -808,101 +200,23 @@
       "name": "_noise",
       "pnl": 9969.0,
       "elo": 1052.1
+    },
+    {
+      "week": 17,
+      "league": "bot",
+      "name": "_noise",
+      "pnl": 882.61,
+      "elo": 1063.4
     }
   ],
   "elo": {
     "example_meanrev": 1000,
-    "_noise": 1052.1,
-    "_mm": 947.9
+    "_noise": 1063.4,
+    "_mm": 936.6
   },
   "trader_cache": {},
-  "twap_samples": [
-    {
-      "ts": 1798259974.8207011,
-      "stats": {
-        "DSTAR": 0,
-        "DFORK": 0,
-        "VSCODE": 91,
-        "REACT": 68,
-        "VSCREACT": 23,
-        "OAVSAN": -6,
-        "RUSTGO": 124,
-        "BUNVNODE": 99,
-        "NEXTREMIX": -16
-      }
-    },
-    {
-      "ts": 1798284376.4370854,
-      "stats": {
-        "DSTAR": 0,
-        "DFORK": 0,
-        "VSCODE": 121,
-        "REACT": 86,
-        "VSCREACT": 35,
-        "OAVSAN": -6,
-        "RUSTGO": 145,
-        "BUNVNODE": 93,
-        "NEXTREMIX": -7
-      }
-    },
-    {
-      "ts": 1798305605.4514468,
-      "stats": {
-        "DSTAR": 0,
-        "DFORK": 0,
-        "VSCODE": 141,
-        "REACT": 95,
-        "VSCREACT": 46,
-        "OAVSAN": -6,
-        "RUSTGO": 144,
-        "BUNVNODE": 91,
-        "NEXTREMIX": 5
-      }
-    },
-    {
-      "ts": 1798320240.5272052,
-      "stats": {
-        "DSTAR": 0,
-        "DFORK": 0,
-        "VSCODE": 155,
-        "REACT": 111,
-        "VSCREACT": 44,
-        "OAVSAN": 3,
-        "RUSTGO": 150,
-        "BUNVNODE": 83,
-        "NEXTREMIX": 20
-      }
-    },
-    {
-      "ts": 1798333847.407537,
-      "stats": {
-        "DSTAR": 0,
-        "DFORK": 0,
-        "VSCODE": 164,
-        "REACT": 116,
-        "VSCREACT": 48,
-        "OAVSAN": 1,
-        "RUSTGO": 156,
-        "BUNVNODE": 71,
-        "NEXTREMIX": 29
-      }
-    }
-  ],
+  "twap_samples": [],
   "prior_week_snapshot": {
-    "gitrade_stars": 0,
-    "gitrade_forks": 0,
-    "vscode_stars": 194584,
-    "react_stars": 251539,
-    "openai_sdk_stars": 32420,
-    "anthropic_sdk_stars": 4187,
-    "rust_stars": 121807,
-    "go_stars": 138382,
-    "bun_stars": 97431,
-    "node_stars": 122626,
-    "nextjs_stars": 144072,
-    "remix_stars": 56675
-  },
-  "current_raw_snapshot": {
     "gitrade_stars": 0,
     "gitrade_forks": 0,
     "vscode_stars": 194749,
@@ -916,13 +230,9 @@
     "nextjs_stars": 144100,
     "remix_stars": 56673
   },
-  "weekly_volume": {
-    "REACT": 31
-  },
-  "active_this_week": [
-    "_mm",
-    "_noise"
-  ],
+  "current_raw_snapshot": {},
+  "weekly_volume": {},
+  "active_this_week": [],
   "tick": 539,
   "star_cache": {}
 }
