@@ -4,13 +4,13 @@
   "fair_value": {
     "DSTAR": 0,
     "DFORK": 0,
-    "VSCODE": 164,
-    "REACT": 116,
+    "VSCODE": 165,
+    "REACT": 117,
     "VSCREACT": 48,
     "OAVSAN": 1,
-    "RUSTGO": 156,
+    "RUSTGO": 159,
     "BUNVNODE": 71,
-    "NEXTREMIX": 29
+    "NEXTREMIX": 30
   },
   "books": {
     "DSTAR": {
@@ -70,6 +70,12 @@
           "qty": 8,
           "price": 172.46,
           "ts": 1797839779.4883504
+        },
+        {
+          "owner": "_mm",
+          "qty": 8,
+          "price": 160.32,
+          "ts": 1798336330.349631
         },
         {
           "owner": "_mm",
@@ -268,6 +274,12 @@
         {
           "owner": "_mm",
           "qty": 8,
+          "price": 168.7,
+          "ts": 1798324153.7401068
+        },
+        {
+          "owner": "_mm",
+          "qty": 8,
           "price": 170.44,
           "ts": 1797875326.4567778
         },
@@ -322,8 +334,8 @@
         {
           "owner": "_mm",
           "qty": 8,
-          "price": 168.7,
-          "ts": 1798324153.7401068
+          "price": 173.68,
+          "ts": 1798336330.349631
         }
       ]
     },
@@ -346,6 +358,12 @@
           "qty": 6,
           "price": 126.79,
           "ts": 1797972323.5167603
+        },
+        {
+          "owner": "_mm",
+          "qty": 8,
+          "price": 113.68,
+          "ts": 1798336330.349631
         },
         {
           "owner": "_mm",
@@ -546,6 +564,18 @@
           "qty": 8,
           "price": 153.57,
           "ts": 1798037771.788002
+        },
+        {
+          "owner": "_mm",
+          "qty": 8,
+          "price": 123.16,
+          "ts": 1798336330.349631
+        },
+        {
+          "owner": "_noise",
+          "qty": 2,
+          "price": 123.4,
+          "ts": 1798336330.349631
         }
       ]
     },
@@ -875,15 +905,15 @@
   "current_raw_snapshot": {
     "gitrade_stars": 0,
     "gitrade_forks": 0,
-    "vscode_stars": 194748,
-    "react_stars": 251655,
+    "vscode_stars": 194749,
+    "react_stars": 251656,
     "openai_sdk_stars": 32460,
     "anthropic_sdk_stars": 4226,
-    "rust_stars": 122207,
+    "rust_stars": 122210,
     "go_stars": 138626,
-    "bun_stars": 97571,
-    "node_stars": 122695,
-    "nextjs_stars": 144099,
+    "bun_stars": 97572,
+    "node_stars": 122696,
+    "nextjs_stars": 144100,
     "remix_stars": 56673
   },
   "weekly_volume": {
@@ -893,6 +923,6 @@
     "_mm",
     "_noise"
   ],
-  "tick": 538,
+  "tick": 539,
   "star_cache": {}
 }
