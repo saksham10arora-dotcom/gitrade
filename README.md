@@ -4,7 +4,7 @@
 [![Bot League](https://img.shields.io/badge/bots-submit_a_PR-0d1117?style=flat-square&color=58a6ff)](CONTRIBUTING.md)
 
 <!-- TIMESTAMP_START -->
-_Last updated: 2026-12-27 01:52 UTC_
+_Last updated: 2026-12-27 08:35 UTC_
 <!-- TIMESTAMP_END -->
 
 ---
@@ -38,17 +38,17 @@ The number on Sunday morning is the trailing average, NOT the final delta. That 
 |--------|-----------|------------|-----|--------|
 | $DSTAR | 0 | ? | 0 | ⚪ |
 | $DFORK | 0 | ? | 0 | ⚪ |
-| $VSCODE | 165 | ? | 0 | ⚪ |
-| $REACT | 117 | 16.43 | 31 | 🟢 |
-| $VSCREACT | 48 | ? | 0 | ⚪ |
-| $OAVSAN | 1 | ? | 0 | ⚪ |
-| $RUSTGO | 159 | ? | 0 | ⚪ |
-| $BUNVNODE | 71 | ? | 0 | ⚪ |
-| $NEXTREMIX | 30 | ? | 0 | ⚪ |
+| $VSCODE | 7 | ? | 0 | ⚪ |
+| $REACT | 8 | ? | 0 | ⚪ |
+| $VSCREACT | -1 | ? | 0 | ⚪ |
+| $OAVSAN | -3 | ? | 0 | ⚪ |
+| $RUSTGO | 16 | ? | 0 | ⚪ |
+| $BUNVNODE | -6 | ? | 0 | ⚪ |
+| $NEXTREMIX | 8 | ? | 0 | ⚪ |
 <!-- STATS_END -->
 
 <!-- COUNTDOWN_START -->
-**Settlement in: 0d 2h 0m**
+**Settlement in: 6d 20h 2m**
 <!-- COUNTDOWN_END -->
 
 ---
@@ -68,22 +68,15 @@ The number on Sunday morning is the trailing average, NOT the final delta. That 
 **$VSCODE**
 | Side | Price | Qty | Owner |
 |------|-------|-----|-------|
-| ASK | 44.92 | 8 | _mm |
-| ASK | 37.51 | 8 | _mm |
-| ASK | 10.4 | 8 | _mm |
-| BID | 241.85 | 8 | _mm |
-| BID | 219.43 | 8 | _mm |
-| BID | 215.48 | 8 | _mm |
+| ASK | 72.8 | 8 | _mm |
+| BID | 67.2 | 8 | _mm |
 
 **$REACT**
 | Side | Price | Qty | Owner |
 |------|-------|-----|-------|
-| ASK | 40.97 | 8 | _mm |
-| ASK | 23.03 | 4 | _mm |
-| ASK | 16.43 | 5 | _mm |
-| BID | 141.76 | 7 | _mm |
-| BID | 133.36 | 7 | _mm |
-| BID | 126.79 | 6 | _mm |
+| ASK | 83.2 | 8 | _mm |
+| BID | 76.8 | 8 | _mm |
+| BID | 7.82 | 4 | _noise |
 
 **$VSCREACT**
 | Side | Price | Qty | Owner |
@@ -164,9 +157,9 @@ Bots run sandboxed: **2s timeout**, **6 orders/tick max**. See [`bots/example_me
 <!-- BOT_BOARD_START -->
 | Rank | Name | P&L |
 |------|------|-----|
-| 🥇 | _noise | +899 |
+| 🥇 | _mm | +0 |
 | 🥈 | _momentum | +0 |
-| 🥉 | _mm | -899 |
+| 🥉 | _noise | +0 |
 <!-- BOT_BOARD_END -->
 
 ---
@@ -196,6 +189,7 @@ The market price is where people think those numbers land. Settlement is where t
 <!-- HALLOFFAME_START -->
 | Week | League | Champion | P&L |
 |------|--------|----------|-----|
+| 17 | bot | _noise | +883 |
 | 16 | bot | _noise | +9969 |
 | 15 | bot | _mm | +78 |
 | 14 | bot | _noise | +3766 |
@@ -205,7 +199,6 @@ The market price is where people think those numbers land. Settlement is where t
 | 10 | bot | _mm | +884 |
 | 9 | bot | _noise | +12377 |
 | 8 | bot | _mm | +8475 |
-| 7 | bot | _mm | +2739 |
 <!-- HALLOFFAME_END -->
 
 ## ELO Ladder
@@ -213,15 +206,15 @@ The market price is where people think those numbers land. Settlement is where t
 <!-- ELO_START -->
 | Rank | Trader | ELO |
 |------|--------|-----|
-| 🥇 | _noise | 1052 |
+| 🥇 | _noise | 1063 |
 | 🥈 | example_meanrev | 1000 |
-| 🥉 | _mm | 948 |
+| 🥉 | _mm | 937 |
 <!-- ELO_END -->
 
 ## TWAP Settlement Progress
 
 <!-- TWAP_START -->
-**TWAP samples:** `████░░░░░░░░░░░░░░░░` 5/24h. Settlement price will average these readings
+**TWAP samples:** `░░░░░░░░░░░░░░░░░░░░` 1/24h. Settlement price will average these readings
 <!-- TWAP_END -->
 
 ---

@@ -4,15 +4,86 @@
   "fair_value": {
     "DSTAR": 0,
     "DFORK": 0,
-    "VSCODE": 6,
-    "REACT": 7,
+    "VSCODE": 7,
+    "REACT": 8,
     "VSCREACT": -1,
     "OAVSAN": -3,
-    "RUSTGO": 15,
-    "BUNVNODE": -5,
-    "NEXTREMIX": 7
+    "RUSTGO": 16,
+    "BUNVNODE": -6,
+    "NEXTREMIX": 8
   },
-  "books": {},
+  "books": {
+    "DSTAR": {
+      "bids": [],
+      "asks": []
+    },
+    "DFORK": {
+      "bids": [],
+      "asks": []
+    },
+    "VSCODE": {
+      "bids": [
+        {
+          "owner": "_mm",
+          "qty": 8,
+          "price": 67.2,
+          "ts": 1798360528.5069747
+        }
+      ],
+      "asks": [
+        {
+          "owner": "_mm",
+          "qty": 8,
+          "price": 72.8,
+          "ts": 1798360528.5069747
+        }
+      ]
+    },
+    "REACT": {
+      "bids": [
+        {
+          "owner": "_mm",
+          "qty": 8,
+          "price": 76.8,
+          "ts": 1798360528.5069747
+        },
+        {
+          "owner": "_noise",
+          "qty": 4,
+          "price": 7.82,
+          "ts": 1798360528.5069747
+        }
+      ],
+      "asks": [
+        {
+          "owner": "_mm",
+          "qty": 8,
+          "price": 83.2,
+          "ts": 1798360528.5069747
+        }
+      ]
+    },
+    "VSCREACT": {
+      "bids": [],
+      "asks": []
+    },
+    "OAVSAN": {
+      "bids": [],
+      "asks": []
+    },
+    "RUSTGO": {
+      "bids": [],
+      "asks": []
+    },
+    "BUNVNODE": {
+      "bids": [],
+      "asks": []
+    },
+    "NEXTREMIX": {
+      "bids": [],
+      "asks": []
+    }
+  },
   "accounts": {
     "_mm": {
       "cash": 1000.0,
@@ -248,19 +319,19 @@
   "current_raw_snapshot": {
     "gitrade_stars": 0,
     "gitrade_forks": 0,
-    "vscode_stars": 194755,
-    "react_stars": 251663,
+    "vscode_stars": 194756,
+    "react_stars": 251664,
     "openai_sdk_stars": 32457,
     "anthropic_sdk_stars": 4226,
-    "rust_stars": 122231,
-    "go_stars": 138632,
+    "rust_stars": 122233,
+    "go_stars": 138633,
     "bun_stars": 97579,
-    "node_stars": 122708,
-    "nextjs_stars": 144107,
+    "node_stars": 122709,
+    "nextjs_stars": 144108,
     "remix_stars": 56673
   },
   "weekly_volume": {},
   "active_this_week": [],
-  "tick": 539,
+  "tick": 540,
   "star_cache": {}
 }
