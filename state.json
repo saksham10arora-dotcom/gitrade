@@ -4,13 +4,13 @@
   "fair_value": {
     "DSTAR": 0,
     "DFORK": 0,
-    "VSCODE": 71,
+    "VSCODE": 72,
     "REACT": 22,
-    "VSCREACT": 49,
-    "OAVSAN": 4,
-    "RUSTGO": 82,
-    "BUNVNODE": -35,
-    "NEXTREMIX": 51
+    "VSCREACT": 50,
+    "OAVSAN": 3,
+    "RUSTGO": 92,
+    "BUNVNODE": -34,
+    "NEXTREMIX": 48
   },
   "books": {
     "DSTAR": {
@@ -440,34 +440,6 @@
   "trader_cache": {},
   "twap_samples": [
     {
-      "ts": 1798359178.5593784,
-      "stats": {
-        "DSTAR": 0,
-        "DFORK": 0,
-        "VSCODE": 6,
-        "REACT": 7,
-        "VSCREACT": -1,
-        "OAVSAN": -3,
-        "RUSTGO": 15,
-        "BUNVNODE": -5,
-        "NEXTREMIX": 7
-      }
-    },
-    {
-      "ts": 1798386696.318652,
-      "stats": {
-        "DSTAR": 0,
-        "DFORK": 0,
-        "VSCODE": 23,
-        "REACT": 15,
-        "VSCREACT": 8,
-        "OAVSAN": 3,
-        "RUSTGO": 28,
-        "BUNVNODE": -29,
-        "NEXTREMIX": 22
-      }
-    },
-    {
       "ts": 1798402890.2970457,
       "stats": {
         "DSTAR": 0,
@@ -508,6 +480,20 @@
         "BUNVNODE": -33,
         "NEXTREMIX": 36
       }
+    },
+    {
+      "ts": 1798482812.433057,
+      "stats": {
+        "DSTAR": 0,
+        "DFORK": 0,
+        "VSCODE": 72,
+        "REACT": 22,
+        "VSCREACT": 50,
+        "OAVSAN": 3,
+        "RUSTGO": 92,
+        "BUNVNODE": -34,
+        "NEXTREMIX": 48
+      }
     }
   ],
   "prior_week_snapshot": {
@@ -527,15 +513,15 @@
   "current_raw_snapshot": {
     "gitrade_stars": 0,
     "gitrade_forks": 0,
-    "vscode_stars": 194820,
+    "vscode_stars": 194821,
     "react_stars": 251678,
     "openai_sdk_stars": 32475,
-    "anthropic_sdk_stars": 4237,
-    "rust_stars": 122366,
-    "go_stars": 138700,
-    "bun_stars": 97619,
-    "node_stars": 122778,
-    "nextjs_stars": 144154,
+    "anthropic_sdk_stars": 4238,
+    "rust_stars": 122377,
+    "go_stars": 138701,
+    "bun_stars": 97622,
+    "node_stars": 122780,
+    "nextjs_stars": 144151,
     "remix_stars": 56676
   },
   "weekly_volume": {
