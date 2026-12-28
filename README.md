@@ -4,7 +4,7 @@
 [![Bot League](https://img.shields.io/badge/bots-submit_a_PR-0d1117?style=flat-square&color=58a6ff)](CONTRIBUTING.md)
 
 <!-- TIMESTAMP_START -->
-_Last updated: 2026-12-27 23:58 UTC_
+_Last updated: 2026-12-28 05:59 UTC_
 <!-- TIMESTAMP_END -->
 
 ---
@@ -38,17 +38,17 @@ The number on Sunday morning is the trailing average, NOT the final delta. That 
 |--------|-----------|------------|-----|--------|
 | $DSTAR | 0 | ? | 0 | ⚪ |
 | $DFORK | 0 | ? | 0 | ⚪ |
-| $VSCODE | 30 | ? | 0 | ⚪ |
-| $REACT | 18 | 172.8 | 4 | 🔴 |
-| $VSCREACT | 12 | ? | 0 | ⚪ |
-| $OAVSAN | 7 | ? | 0 | ⚪ |
-| $RUSTGO | 41 | ? | 0 | ⚪ |
-| $BUNVNODE | -31 | ? | 0 | ⚪ |
-| $NEXTREMIX | 29 | ? | 0 | ⚪ |
+| $VSCODE | 36 | ? | 0 | ⚪ |
+| $REACT | 19 | 172.8 | 4 | 🔴 |
+| $VSCREACT | 17 | ? | 0 | ⚪ |
+| $OAVSAN | 6 | ? | 0 | ⚪ |
+| $RUSTGO | 51 | ? | 0 | ⚪ |
+| $BUNVNODE | -34 | ? | 0 | ⚪ |
+| $NEXTREMIX | 33 | ? | 0 | ⚪ |
 <!-- STATS_END -->
 
 <!-- COUNTDOWN_START -->
-**Settlement in: 6d 4h 39m**
+**Settlement in: 5d 22h 38m**
 <!-- COUNTDOWN_END -->
 
 ---
@@ -68,18 +68,18 @@ The number on Sunday morning is the trailing average, NOT the final delta. That 
 **$VSCODE**
 | Side | Price | Qty | Owner |
 |------|-------|-----|-------|
-| ASK | 271.07 | 8 | _mm |
+| ASK | 248.02 | 8 | _mm |
 | ASK | 239.2 | 8 | _mm |
 | ASK | 72.8 | 8 | _mm |
 | BID | 288.0 | 8 | _mm |
 | BID | 250.22 | 8 | _mm |
-| BID | 220.8 | 8 | _mm |
+| BID | 228.94 | 8 | _mm |
 
 **$REACT**
 | Side | Price | Qty | Owner |
 |------|-------|-----|-------|
-| ASK | 162.64 | 8 | _mm |
 | ASK | 145.6 | 8 | _mm |
+| ASK | 130.9 | 8 | _mm |
 | ASK | 83.2 | 8 | _mm |
 | BID | 172.8 | 4 | _mm |
 | BID | 150.13 | 8 | _mm |
@@ -221,7 +221,7 @@ The market price is where people think those numbers land. Settlement is where t
 ## TWAP Settlement Progress
 
 <!-- TWAP_START -->
-**TWAP samples:** `██░░░░░░░░░░░░░░░░░░` 3/24h. Settlement price will average these readings
+**TWAP samples:** `███░░░░░░░░░░░░░░░░░` 4/24h. Settlement price will average these readings
 <!-- TWAP_END -->
 
 ---
