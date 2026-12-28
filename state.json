@@ -8,7 +8,7 @@
     "REACT": 18,
     "VSCREACT": 12,
     "OAVSAN": 7,
-    "RUSTGO": 41,
+    "RUSTGO": 43,
     "BUNVNODE": -31,
     "NEXTREMIX": 29
   },
@@ -418,6 +418,20 @@
         "BUNVNODE": -31,
         "NEXTREMIX": 29
       }
+    },
+    {
+      "ts": 1798418089.2239509,
+      "stats": {
+        "DSTAR": 0,
+        "DFORK": 0,
+        "VSCODE": 30,
+        "REACT": 18,
+        "VSCREACT": 12,
+        "OAVSAN": 7,
+        "RUSTGO": 43,
+        "BUNVNODE": -31,
+        "NEXTREMIX": 29
+      }
     }
   ],
   "prior_week_snapshot": {
@@ -441,7 +455,7 @@
     "react_stars": 251674,
     "openai_sdk_stars": 32469,
     "anthropic_sdk_stars": 4228,
-    "rust_stars": 122292,
+    "rust_stars": 122294,
     "go_stars": 138667,
     "bun_stars": 97597,
     "node_stars": 122752,
