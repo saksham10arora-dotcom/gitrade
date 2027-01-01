@@ -4,13 +4,13 @@
   "fair_value": {
     "DSTAR": 0,
     "DFORK": 0,
-    "VSCODE": 219,
+    "VSCODE": 222,
     "REACT": 164,
-    "VSCREACT": 55,
+    "VSCREACT": 58,
     "OAVSAN": 4,
     "RUSTGO": 323,
     "BUNVNODE": 4,
-    "NEXTREMIX": 139
+    "NEXTREMIX": 140
   },
   "books": {
     "DSTAR": {
@@ -58,6 +58,12 @@
           "qty": 8,
           "price": 276.49,
           "ts": 1798789371.5079944
+        },
+        {
+          "owner": "_mm",
+          "qty": 8,
+          "price": 272.28,
+          "ts": 1798819677.0364122
         },
         {
           "owner": "_mm",
@@ -220,6 +226,12 @@
         {
           "owner": "_mm",
           "qty": 8,
+          "price": 299.53,
+          "ts": 1798789371.5079944
+        },
+        {
+          "owner": "_mm",
+          "qty": 8,
           "price": 311.96,
           "ts": 1798560014.5204482
         },
@@ -250,13 +262,19 @@
         {
           "owner": "_mm",
           "qty": 8,
-          "price": 299.53,
-          "ts": 1798789371.5079944
+          "price": 294.97,
+          "ts": 1798819677.0364122
         }
       ]
     },
     "REACT": {
       "bids": [
+        {
+          "owner": "_mm",
+          "qty": 8,
+          "price": 201.15,
+          "ts": 1798819677.0364122
+        },
         {
           "owner": "_mm",
           "qty": 6,
@@ -524,6 +542,12 @@
           "ts": 1798386135.9755905
         },
         {
+          "owner": "_noise",
+          "qty": 3,
+          "price": 155.59,
+          "ts": 1798789371.5079944
+        },
+        {
           "owner": "_mm",
           "qty": 8,
           "price": 160.01,
@@ -578,10 +602,16 @@
           "ts": 1798789371.5079944
         },
         {
+          "owner": "_mm",
+          "qty": 8,
+          "price": 217.91,
+          "ts": 1798819677.0364122
+        },
+        {
           "owner": "_noise",
           "qty": 3,
-          "price": 155.59,
-          "ts": 1798789371.5079944
+          "price": 166.48,
+          "ts": 1798819677.0364122
         }
       ]
     },
@@ -894,15 +924,15 @@
   "current_raw_snapshot": {
     "gitrade_stars": 0,
     "gitrade_forks": 0,
-    "vscode_stars": 194968,
+    "vscode_stars": 194971,
     "react_stars": 251820,
     "openai_sdk_stars": 32489,
     "anthropic_sdk_stars": 4251,
-    "rust_stars": 122721,
-    "go_stars": 138814,
+    "rust_stars": 122723,
+    "go_stars": 138816,
     "bun_stars": 97764,
     "node_stars": 122884,
-    "nextjs_stars": 144245,
+    "nextjs_stars": 144246,
     "remix_stars": 56679
   },
   "weekly_volume": {
@@ -912,6 +942,6 @@
     "_mm",
     "_noise"
   ],
-  "tick": 558,
+  "tick": 559,
   "star_cache": {}
 }
