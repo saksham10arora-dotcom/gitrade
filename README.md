@@ -4,7 +4,7 @@
 [![Bot League](https://img.shields.io/badge/bots-submit_a_PR-0d1117?style=flat-square&color=58a6ff)](CONTRIBUTING.md)
 
 <!-- TIMESTAMP_START -->
-_Last updated: 2027-01-01 16:07 UTC_
+_Last updated: 2027-01-01 22:17 UTC_
 <!-- TIMESTAMP_END -->
 
 ---
@@ -38,17 +38,17 @@ The number on Sunday morning is the trailing average, NOT the final delta. That 
 |--------|-----------|------------|-----|--------|
 | $DSTAR | 0 | ? | 0 | ⚪ |
 | $DFORK | 0 | ? | 0 | ⚪ |
-| $VSCODE | 222 | ? | 0 | ⚪ |
-| $REACT | 164 | 31.66 | 9 | 🟢 |
-| $VSCREACT | 58 | ? | 0 | ⚪ |
-| $OAVSAN | 4 | ? | 0 | ⚪ |
-| $RUSTGO | 323 | ? | 0 | ⚪ |
-| $BUNVNODE | 4 | ? | 0 | ⚪ |
-| $NEXTREMIX | 140 | ? | 0 | ⚪ |
+| $VSCODE | 239 | ? | 0 | ⚪ |
+| $REACT | 173 | 31.66 | 9 | 🟢 |
+| $VSCREACT | 66 | ? | 0 | ⚪ |
+| $OAVSAN | 6 | ? | 0 | ⚪ |
+| $RUSTGO | 337 | ? | 0 | ⚪ |
+| $BUNVNODE | -1 | ? | 0 | ⚪ |
+| $NEXTREMIX | 147 | ? | 0 | ⚪ |
 <!-- STATS_END -->
 
 <!-- COUNTDOWN_START -->
-**Settlement in: 1d 12h 30m**
+**Settlement in: 1d 6h 20m**
 <!-- COUNTDOWN_END -->
 
 ---
@@ -81,9 +81,9 @@ The number on Sunday morning is the trailing average, NOT the final delta. That 
 | ASK | 83.2 | 7 | _mm |
 | ASK | 41.93 | 2 | _noise |
 | ASK | 31.66 | 1 | _noise |
+| BID | 202.68 | 8 | _mm |
 | BID | 201.15 | 8 | _mm |
 | BID | 195.25 | 6 | _mm |
-| BID | 179.19 | 8 | _mm |
 
 **$VSCREACT**
 | Side | Price | Qty | Owner |
@@ -164,9 +164,9 @@ Bots run sandboxed: **2s timeout**, **6 orders/tick max**. See [`bots/example_me
 <!-- BOT_BOARD_START -->
 | Rank | Name | P&L |
 |------|------|-----|
-| 🥇 | _noise | +154 |
+| 🥇 | _noise | +149 |
 | 🥈 | _momentum | +0 |
-| 🥉 | _mm | -154 |
+| 🥉 | _mm | -149 |
 <!-- BOT_BOARD_END -->
 
 ---
