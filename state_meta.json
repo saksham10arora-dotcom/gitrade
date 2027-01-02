@@ -1,21 +1,21 @@
 {
   "week": 18,
-  "tick": 561,
+  "tick": 562,
   "fair_value": {
     "DSTAR": 0,
     "DFORK": 0,
-    "VSCODE": 247,
-    "REACT": 178,
-    "VSCREACT": 69,
-    "OAVSAN": 6,
-    "RUSTGO": 345,
-    "BUNVNODE": -5,
-    "NEXTREMIX": 151
+    "VSCODE": 264,
+    "REACT": 180,
+    "VSCREACT": 84,
+    "OAVSAN": 7,
+    "RUSTGO": 358,
+    "BUNVNODE": 1,
+    "NEXTREMIX": 152
   },
   "last_price": {
-    "REACT": 83.2
+    "REACT": 93.44
   },
   "top_human": "example_meanrev",
-  "top_bot": "_noise",
+  "top_bot": "_mm",
   "twap_samples": 4
 }

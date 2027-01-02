@@ -4,11 +4,11 @@
   "fair_value": {
     "DSTAR": 0,
     "DFORK": 0,
-    "VSCODE": 263,
+    "VSCODE": 264,
     "REACT": 180,
-    "VSCREACT": 83,
+    "VSCREACT": 84,
     "OAVSAN": 7,
-    "RUSTGO": 359,
+    "RUSTGO": 358,
     "BUNVNODE": 1,
     "NEXTREMIX": 152
   },
@@ -52,6 +52,12 @@
           "qty": 8,
           "price": 287.97,
           "ts": 1798560014.5204482
+        },
+        {
+          "owner": "_mm",
+          "qty": 8,
+          "price": 284.83,
+          "ts": 1798884433.9567535
         },
         {
           "owner": "_mm",
@@ -256,6 +262,12 @@
         {
           "owner": "_mm",
           "qty": 8,
+          "price": 303.43,
+          "ts": 1798858309.2372012
+        },
+        {
+          "owner": "_mm",
+          "qty": 8,
           "price": 311.96,
           "ts": 1798560014.5204482
         },
@@ -286,8 +298,8 @@
         {
           "owner": "_mm",
           "qty": 8,
-          "price": 303.43,
-          "ts": 1798858309.2372012
+          "price": 308.57,
+          "ts": 1798884433.9567535
         }
       ]
     },
@@ -316,6 +328,12 @@
           "qty": 6,
           "price": 195.25,
           "ts": 1798789371.5079944
+        },
+        {
+          "owner": "_mm",
+          "qty": 2,
+          "price": 194.2,
+          "ts": 1798884433.9567535
         },
         {
           "owner": "_mm",
@@ -488,18 +506,6 @@
       ],
       "asks": [
         {
-          "owner": "_noise",
-          "qty": 1,
-          "price": 31.66,
-          "ts": 1798530298.1637728
-        },
-        {
-          "owner": "_noise",
-          "qty": 2,
-          "price": 41.93,
-          "ts": 1798598669.2388995
-        },
-        {
           "owner": "_mm",
           "qty": 2,
           "price": 83.2,
@@ -507,13 +513,7 @@
         },
         {
           "owner": "_noise",
-          "qty": 1,
-          "price": 86.38,
-          "ts": 1798688282.192229
-        },
-        {
-          "owner": "_noise",
-          "qty": 5,
+          "qty": 3,
           "price": 93.44,
           "ts": 1798717142.189255
         },
@@ -666,6 +666,18 @@
           "qty": 8,
           "price": 219.57,
           "ts": 1798841871.1768014
+        },
+        {
+          "owner": "_mm",
+          "qty": 8,
+          "price": 210.39,
+          "ts": 1798884433.9567535
+        },
+        {
+          "owner": "_noise",
+          "qty": 2,
+          "price": 186.41,
+          "ts": 1798884433.9567535
         }
       ]
     },
@@ -692,13 +704,13 @@
   },
   "accounts": {
     "_mm": {
-      "cash": 446.8299999999999,
+      "cash": 58.0499999999999,
       "cash_at_week_start": 1000.0,
       "positions": {
         "DSTAR": 0,
         "DFORK": 0,
         "VSCODE": 0,
-        "REACT": 2,
+        "REACT": 8,
         "VSCREACT": 0,
         "OAVSAN": 0,
         "RUSTGO": 0,
@@ -724,13 +736,13 @@
       "league": "human"
     },
     "_noise": {
-      "cash": 71006.67,
+      "cash": 71395.45000000001,
       "cash_at_week_start": 70453.5,
       "positions": {
         "DSTAR": 0,
         "DFORK": 0,
         "VSCODE": 0,
-        "REACT": -2,
+        "REACT": -8,
         "VSCREACT": 0,
         "OAVSAN": 0,
         "RUSTGO": 0,
@@ -757,7 +769,7 @@
     }
   },
   "last_price": {
-    "REACT": 83.2
+    "REACT": 93.44
   },
   "price_history": {
     "REACT": [
@@ -767,7 +779,11 @@
       83.2,
       22.31,
       31.66,
-      83.2
+      83.2,
+      31.66,
+      41.93,
+      86.38,
+      93.44
     ]
   },
   "hall_of_fame": [
@@ -979,24 +995,24 @@
   "current_raw_snapshot": {
     "gitrade_stars": 0,
     "gitrade_forks": 0,
-    "vscode_stars": 195012,
+    "vscode_stars": 195013,
     "react_stars": 251836,
     "openai_sdk_stars": 32492,
     "anthropic_sdk_stars": 4251,
-    "rust_stars": 122779,
-    "go_stars": 138836,
+    "rust_stars": 122780,
+    "go_stars": 138838,
     "bun_stars": 97778,
     "node_stars": 122901,
     "nextjs_stars": 144255,
     "remix_stars": 56676
   },
   "weekly_volume": {
-    "REACT": 14
+    "REACT": 20
   },
   "active_this_week": [
     "_mm",
     "_noise"
   ],
-  "tick": 561,
+  "tick": 562,
   "star_cache": {}
 }
